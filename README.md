@@ -22,7 +22,7 @@ Four retrieval paths over the same Chroma index, all ending in MMR (k=3, lambda 
 | MidBonus | 0.859 | ~3-6 s |
 | Full | 0.751 | ~3-6 s |
 
-The full story is in the write-up: TODO link.
+The full story is in the write-up: [When plain vector search beat the LLM smarts](https://medium.com/@mcamar33/when-plain-vector-search-beat-the-llm-smarts-9da3d155e3c6).
 
 ## Setup
 
