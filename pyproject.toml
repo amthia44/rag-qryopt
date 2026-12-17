@@ -1,0 +1,34 @@
+[project]
+name = "rag-query-optimization"
+version = "0.1.0"
+description = "Local RAG (Retrieval-Augmented Generation) project built for query optimization"
+requires-python = ">=3.13"
+
+dependencies=[
+    "langchain",
+    "langchain-ollama",
+    "langchain-chroma",
+    "langchain-community",
+    "langchain-classic",
+    "langchain-text-splitters",
+    "langchain-core",
+    "chromadb",
+    "docx2txt",
+    "pypdf",
+    "python-dotenv",
+    "numpy",
+    "lark"
+]
+
+[project.scripts]
+qryopt-index = "qryopt.indexer:main"
+qryopt-retrieve = "qryopt.custom_retriever:main"
+qryopt-query    = "qryopt.query:main"
+qryopt-eval    = "qryopt.eval_rag_a5:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

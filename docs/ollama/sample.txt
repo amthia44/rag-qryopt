@@ -1,0 +1,5 @@
+Ollama is a tool for running large language models locally
+It supports models like Llama, Qwen, Mistral, and Phi.
+Ollama runs on macOS, Linux, and Windows.
+The default API port is 11434.
+Models are stored in ~/.ollama/models/ on macOS.

@@ -1,0 +1,47 @@
+RETRIEVER_K=8, FAST_RETRIEVER_K=8, CHROMA_DIR=./chroma_db_headings, smoke_test=False
+
+================================================================================
+EVALUATION: 
+================================================================================
+
+--------------------------------------------------------------------------------------------------------------
+bm1 Benchmark Fast=0.67 (29.45ms)  Mid=0.67 (2176.89ms) MidBonus=0.67 (4079.75ms) Full=0.67 (3921.82ms) d0=0.72
+bm2 Benchmark Fast=1.00 (29.25ms)  Mid=1.00 (2698.98ms) MidBonus=1.00 (4599.11ms) Full=1.00 (4434.10ms) d0=0.47
+bm3 Benchmark Fast=1.00 (32.72ms)  Mid=1.00 (2988.29ms) MidBonus=1.00 (4998.99ms) Full=1.00 (4877.45ms) d0=0.48
+bm4 Benchmark Fast=1.00 (32.58ms)  Mid=1.00 (2923.65ms) MidBonus=1.00 (5072.97ms) Full=1.00 (4942.22ms) d0=0.67
+bm5 Benchmark Fast=1.00 (31.25ms)  Mid=1.00 (2249.68ms) MidBonus=1.00 (4011.72ms) Full=1.00 (3906.80ms) d0=0.64
+rag1 RAG Fast=1.00 (30.08ms)  Mid=1.00 (2449.47ms) MidBonus=1.00 (4453.10ms) Full=1.00 (4317.10ms) d0=0.45
+rag2 RAG Fast=1.00 (31.29ms)  Mid=1.00 (2111.36ms) MidBonus=1.00 (3917.33ms) Full=1.00 (3843.34ms) d0=0.43
+rag3 RAG Fast=1.00 (33.83ms)  Mid=1.00 (2862.18ms) MidBonus=1.00 (5498.97ms) Full=1.00 (5343.21ms) d0=0.55
+rag4 RAG Fast=0.80 (32.96ms)  Mid=0.80 (1802.26ms) MidBonus=0.80 (3424.61ms) Full=0.80 (3343.79ms) d0=0.80
+rag5 RAG Fast=0.80 (32.74ms)  Mid=0.80 (2445.39ms) MidBonus=0.80 (4254.84ms) Full=0.80 (4185.53ms) d0=0.75
+cross1 Cross Fast=1.00 (30.87ms)  Mid=1.00 (1593.76ms) MidBonus=1.00 (3207.70ms) Full=1.00 (3137.99ms) d0=0.70
+cross2 Cross Fast=1.00 (31.68ms)  Mid=1.00 (2242.89ms) MidBonus=1.00 (4162.71ms) Full=1.00 (3994.42ms) d0=0.61
+neg1 Negative Fast=0.33 (32.10ms)  Mid=0.33 (1665.18ms) MidBonus=0.33 (3380.00ms) Full=0.33 (3351.46ms) d0=1.08
+neg2 Negative Fast=0.00 (28.38ms)  Mid=0.00 (1739.44ms) MidBonus=0.00 (3570.83ms) Full=0.00 (3466.73ms) d0=1.27
+para1 Paraphrase Fast=1.00 (37.01ms)  Mid=1.00 (3065.78ms) MidBonus=1.00 (4743.24ms) Full=1.00 (4595.55ms) d0=0.75
+para2 Paraphrase Fast=1.00 (36.81ms)  Mid=1.00 (3467.89ms) MidBonus=1.00 (5633.97ms) Full=0.00 (5482.24ms) d0=0.74
+para3 Paraphrase Fast=0.50 (34.71ms)  Mid=0.50 (3735.61ms) MidBonus=0.50 (6370.03ms) Full=1.00 (6237.58ms) d0=0.64
+para4 Paraphrase Fast=0.50 (33.42ms)  Mid=0.00 (3114.72ms) MidBonus=0.00 (5282.61ms) Full=0.00 (4970.45ms) d0=0.88
+para5 Paraphrase Fast=1.00 (35.20ms)  Mid=1.00 (3865.56ms) MidBonus=1.00 (5269.31ms) Full=1.00 (5238.66ms) d0=0.96
+para6 Paraphrase Fast=1.00 (30.53ms)  Mid=1.00 (2726.34ms) MidBonus=1.00 (4492.84ms) Full=1.00 (4342.66ms) d0=0.76
+para7 Paraphrase Fast=1.00 (33.72ms)  Mid=1.00 (3334.60ms) MidBonus=1.00 (5576.18ms) Full=0.00 (5429.93ms) d0=0.80
+para8 Paraphrase Fast=1.00 (31.02ms)  Mid=1.00 (3142.64ms) MidBonus=1.00 (4972.63ms) Full=1.00 (4804.12ms) d0=0.87
+vague1 Vague Fast=0.00 (34.58ms)  Mid=0.00 (3666.65ms) MidBonus=0.00 (5314.35ms) Full=0.00 (5118.89ms) d0=0.78
+vague2 Vague Fast=1.00 (33.75ms)  Mid=1.00 (2740.51ms) MidBonus=1.00 (5031.88ms) Full=0.00 (4864.44ms) d0=0.83
+vague3 Vague Fast=1.00 (34.21ms)  Mid=1.00 (1860.28ms) MidBonus=1.00 (3830.65ms) Full=1.00 (3670.44ms) d0=0.85
+neg3 Negative Fast=0.00 (37.80ms)  Mid=0.00 (3857.64ms) MidBonus=0.00 (6558.83ms) Full=0.00 (6407.99ms) d0=0.81
+neg4 Negative Fast=0.00 (31.97ms)  Mid=0.00 (2378.85ms) MidBonus=0.00 (4601.95ms) Full=0.00 (4445.28ms) d0=0.85
+neg5 Negative Fast=0.33 (34.45ms)  Mid=0.33 (2247.71ms) MidBonus=0.33 (3939.39ms) Full=0.33 (3780.91ms) d0=0.65
+neg6 Negative Fast=0.00 (33.31ms)  Mid=0.00 (2293.06ms) MidBonus=0.00 (6065.94ms) Full=0.00 (10342.44ms) d0=0.65
+neg7 Negative Fast=0.33 (78.27ms)  Mid=0.33 (12521.43ms) MidBonus=0.33 (8517.12ms) Full=0.33 (14367.90ms) d0=0.59
+neg8 Negative Fast=0.00 (38.74ms)  Mid=0.00 (7103.61ms) MidBonus=0.00 (12328.65ms) Full=0.00 (5289.25ms) d0=0.50
+
+==============================================================================================================
+SUMMARY: Fast vs Mid vs Full retrieval
+--------------------------------------------------------------------------------------------------------------
+Total Answerable Queries: 23
+Average Fast Score: 0.8812
+Average Mid Score: 0.8594
+Average Mid Bonus Score: 0.8594
+Average Full Score: 0.7507
